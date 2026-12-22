@@ -59,7 +59,7 @@
 
   * 💾 **Site-no-ar:** https://api-back-end-gestao-times-1.onrender.com/
   * 💻 **Código-fonte:** [Repositório no GitHub](https://github.com/Arthur-tanaka/API-BACK-END-GESTAO_TIMES)
-  * 🛠️ **Stack:**  HTML, CSS, JavaScript, Node.js
+  * 🛠️ **Stack:**  Python, Django REST Framework, PostgreSQL, JavaScript (Vite)
 
   > *Nota: Como está hospedado no plano gratuito do Render, o primeiro carregamento pode levar cerca de 30 a 50 segundos para iniciar o servidor.*
 </details>
